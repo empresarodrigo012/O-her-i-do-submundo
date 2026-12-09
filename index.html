@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Herói do Submundo</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-shell">
+  <header><div class="brand">⚔ HERÓI DO SUBMUNDO</div><div class="hud"><span>🪙 <b id="coins">0</b></span><span>❤ <b id="lives">3</b></span><span>FASE 1</span></div></header>
+  <main><canvas id="game" width="960" height="540" aria-label="Jogo Herói do Submundo"></canvas>
+    <div id="overlay" class="overlay">
+      <div class="panel"><p class="eyebrow">AVENTURA PIXEL ART</p><h1 id="overlay-title">Herói do Submundo</h1>
+      <p id="overlay-text">Atravesse as cavernas, recolha moedas e derrote as criaturas. Encontre o portal vermelho para concluir a primeira fase.</p>
+      <button id="start">COMEÇAR A FASE</button><small>PC: A/D ou ←/→ · Espaço pula · Shift corre · J ataca</small></div>
+    </div>
+    <div id="victory" class="overlay hidden"><div class="panel victory"><div class="trophy">✦</div><p class="eyebrow">MISSÃO CONCLUÍDA</p><h1>Você venceu!</h1><p>O herói atravessou o submundo e concluiu a primeira fase.</p><p class="score">Moedas coletadas: <b id="final-coins">0</b></p><button id="again">JOGAR NOVAMENTE</button><small>A próxima fase ficará bloqueada até você comandar.</small></div></div>
+    <div id="gameover" class="overlay hidden"><div class="panel"><p class="eyebrow">FIM DE JOGO</p><h1>O submundo venceu...</h1><p>Suas vidas acabaram. Tente novamente!</p><button id="retry">RECOMEÇAR</button></div></div>
+  </main>
+  <footer><div class="mobile-help">Controles na tela: analógico para andar · ▲ pular · ⚡ correr · ⚔ bater</div><div class="credit">Uma aventura de plataforma em HTML, CSS e JavaScript.</div></footer>
+</div>
+<div class="touch-controls">
+  <div class="stick-area" id="stick"><div class="stick-base"><div class="stick-knob" id="knob"></div></div></div>
+  <div class="action-buttons"><button id="jump" class="touch-btn jump">▲<small>PULAR</small></button><button id="run" class="touch-btn run">⚡<small>CORRER</small></button><button id="attack" class="touch-btn attack">⚔<small>BATER</small></button></div>
+</div>
+<script src="game.js"></script>
+</body></html>
